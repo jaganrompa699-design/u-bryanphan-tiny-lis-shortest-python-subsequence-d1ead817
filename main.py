@@ -1,6 +1,6 @@
 from glob import*
 from bisect import*
-f=glob('/input/*')[0]
+f,=glob('/input/*')
 a=[*map(int,open(f).read().split())][1:]
 o=open('/output/'+f[7:-2]+'out','w')
 while a:
